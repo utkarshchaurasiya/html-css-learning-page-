@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio Preview</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            background: linear-gradient(to right, #1e3c72, #2a5298);
+            color: white;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 30px 80px;
+        }
+
+        header h2 {
+            font-size: 32px;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            margin-left: 40px;
+            font-size: 22px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffd369;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 40px 20px 20px;
+        }
+
+        .hero h1 {
+            font-size: 56px;
+            margin-bottom: 25px;
+        }
+
+        .hero p {
+            font-size: 22px;
+            max-width: 900px;
+            margin: 0 auto 30px;
+            line-height: 1.7;
+        }
+
+        .btn {
+            padding: 16px 40px;
+            background-color: #ffd369;
+            color: black;
+            border: none;
+            border-radius: 40px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 20px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: white;
+            transform: scale(1.07);
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            padding: 40px 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            color: black;
+            width: 320px;
+            padding: 30px;
+            border-radius: 18px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-12px);
+        }
+
+        .card h3 {
+            margin-bottom: 18px;
+            font-size: 26px;
+        }
+
+        .card p {
+            font-size: 19px;
+            line-height: 1.6;
+        }
+
+        footer {
+            text-align: center;
+            padding: 22px;
+            background-color: rgba(0,0,0,0.35);
+            font-size: 20px;
+            font-weight: 500;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Utkarsh.dev</h2>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Projects</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Frontend Developer in Progress</h1>
+        <p>
+            Currently mastering HTML & CSS and moving towards JavaScript 
+            to build interactive, dynamic web applications. Focused on improving 
+            logic, design sense, and real-world project development step by step.
+        </p>
+        <button class="btn">View Projects</button>
+    </section>
+
+    <section class="cards">
+        <div class="card">
+            <h3>HTML</h3>
+            <p>Strong understanding of semantic structure and clean layout building.</p>
+        </div>
+
+        <div class="card">
+            <h3>CSS</h3>
+            <p>Skilled in Flexbox, responsive design, transitions and modern UI styling.</p>
+        </div>
+
+        <div class="card">
+            <h3>Next: JavaScript</h3>
+            <p>Learning programming logic to build dynamic and interactive experiences.</p>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Utkarsh | Building Skills & Growing Daily
+    </footer>
+
+</body>
+</html>
